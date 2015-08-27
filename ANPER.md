@@ -91,11 +91,12 @@ In the [releases](https://github.com/gastonscilingo/ANPER/releases) section you 
 
 To run _ANPER_ you must execute it using the following command:
 
-_java -cp <**ANPER**>:<**LIB**>:<**CASE**> anper.main.Anper [**PROPERTIES PATH**]_ where 
+_java -cp <**ANPER**>:<**LIB**>:<**CASE**>:<**TESTS**> anper.main.Anper [**PROPERTIES PATH**]_ where 
 
 * **ANPER** is the path to _ANPER_'s jar.
 * **LIB** is the path to the lib folder.
-* **CASE** is the path to where the classes of the program you want to repair and its junit tests. 
+* **CASE** is the path to where the classes of the program you want to repair are. 
+* **TESTS** is the path to where the classes of the _JUnit_ tests you want to use are. 
 * **PROPERTIES PATH** is the path to a _.properties_ you want to use.
 
 Any _.properties_ file you want to use must have the following lines (order is not important)
